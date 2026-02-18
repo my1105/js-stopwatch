@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <script
+      src="https://code.jquery.com/jquery-3.2.1.js"
+      integrity="sha256-DZAnKJ/6XZ9si04Hgrsxu/8s717jcIzLy3oi35EouyE="
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="main.css" />
+    <title>ストップウォッチ</title>
+  </head>
+
+  <body>
+    <main class="container">
+      <h3 class="title">ストップウォッチ</h3>
+
+      <div class="display" aria-label="経過時間">
+        <span id="time">00 : 00 : 00 : 000</span>
+      </div>
+
+      <div class="buttons">
+        <button id="start" class="btn btn-primary" type="button">スタート</button>
+        <button id="stop" class="btn btn-secondary" type="button" disabled>ストップ</button>
+        <button id="reset" class="btn btn-danger" type="button" disabled>リセット</button>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
