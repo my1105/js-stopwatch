@@ -8,9 +8,9 @@ $(function () {
   let milli = 0;
 
   function updateTime() {
-    milli += 100;
+    milli += 1; 
 
-    if (milli >= 1000) {
+    if (milli >= 10) {
       milli = 0;
       second++;
     }
@@ -23,12 +23,7 @@ $(function () {
       hour++;
     }
 
-    $("#time").text(
-      `${String(hour).padStart(2, "0")} : ` +
-      `${String(minute).padStart(2, "0")} : ` +
-      `${String(second).padStart(2, "0")} : ` +
-      `${String(milli).padStart(3, "0")}`
-    );
+    $("#time").text(`${hour} : ${minute} : ${second} : ${milli}`);
   }
 
   $("#start").on("click", function () {
@@ -51,7 +46,7 @@ $(function () {
 
   $("#reset").on("click", function () {
     hour = minute = second = milli = 0;
-    $("#time").text("00 : 00 : 00 : 000");
+    $("#time").text("0 : 0 : 0 : 0");
 
     $(this).prop("disabled", true);
   });
